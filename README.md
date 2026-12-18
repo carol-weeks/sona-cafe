@@ -44,6 +44,16 @@ home screen has "Sign in and save progress": save now, change your password,
 switch players, or keep a guest's cafe by making a player. Your cafe saves after
 every customer: day, coins, recipes, upgrades and settings.
 
+## Install on any Linux
+
+    curl -fsSL https://raw.githubusercontent.com/sona-groop/sona-cafe/main/scripts/build-linux.sh | bash
+
+Or, in a copy of this repo: `bash scripts/build-linux.sh`. With Nix (Sona,
+NixOS) it builds with Nix and adds Sona Cafe to your Nix profile. Elsewhere it
+needs GJS with GTK 3 and GStreamer, tells you the install command if they are
+missing, and puts the game in your home folder with a menu entry. No root
+needed, and your saved cafe is kept.
+
 ## Play it
 
 - Linux (GTK 3 with GJS): `nix-build`, then `result/bin/sona-cafe`.
