@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sona Cafe
+Comment=Run a cozy cafe: cook, serve and earn tips. For blind and sighted players.
+Exec=sona-cafe
+Icon=org.sona.Cafe
+Terminal=false
+Categories=Game;KidsGame;
+Keywords=cooking;cafe;kitchen;accessible;game;
